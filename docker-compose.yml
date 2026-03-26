@@ -1,0 +1,10 @@
+services:
+  portfolio:
+    build: .
+    container_name: portfolio
+    ports:
+      - "3410:3410"
+    restart: unless-stopped
+    environment:
+      - PORT=3410
+      - NODE_ENV=production
